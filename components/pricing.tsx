@@ -1,7 +1,13 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { MessageCircle, Check } from "lucide-react"
-import { Badge } from "@/components/ui/badge"
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { MessageCircle, Check } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 
 export function Pricing() {
   const membershipPlans = [
@@ -35,7 +41,12 @@ export function Pricing() {
       price: "80€",
       period: "/mês",
       description: "Acesso completo a todas as modalidades",
-      features: ["Jiu-Jitsu + MMA + Muay Thai", "Skatepark + Open Gym", "Sauna & Banho frio", "Vantagens exclusivas"],
+      features: [
+        "Jiu-Jitsu + MMA + Muay Thai",
+        "Skatepark + Open Gym",
+        "Sauna & Banho frio",
+        "Vantagens exclusivas",
+      ],
       highlight: true,
     },
     {
@@ -73,10 +84,13 @@ export function Pricing() {
       price: "29€",
       period: "/mês",
       description: "Acesso ao ginásio e facilidades",
-      features: ["Acesso ao ginásio & skatepark", "Acesso à sauna & banho frio"],
+      features: [
+        "Acesso ao ginásio & skatepark",
+        "Acesso à sauna & banho frio",
+      ],
       highlight: false,
     },
-  ]
+  ];
 
   const surfPlans = [
     {
@@ -98,12 +112,12 @@ export function Pricing() {
         "Junh-set: 30€/aula",
       ],
     },
-  ]
+  ];
 
   const singleOptions = [
     { name: "DROP-IN CLASS", price: "10€" },
     { name: "DAILY PASS", price: "20€" },
-  ]
+  ];
 
   return (
     <section id="pricing" className="py-20 bg-zinc-50">
@@ -120,16 +134,24 @@ export function Pricing() {
           {membershipPlans.map((plan) => (
             <Card
               key={plan.name}
-              className={`relative ${plan.highlight ? "border-red-600 border-2 shadow-xl" : "border-zinc-200"}`}
+              className={`relative ${
+                plan.highlight
+                  ? "border-red-600 border-2 shadow-xl"
+                  : "border-zinc-200"
+              }`}
             >
               {plan.highlight && (
-                <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-600">Popular</Badge>
+                <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-600">
+                  Popular
+                </Badge>
               )}
               <CardHeader>
                 <CardTitle className="text-2xl">
                   {plan.name}
                   {plan.subtitle && (
-                    <span className="block text-sm font-normal text-muted-foreground mt-1">{plan.subtitle}</span>
+                    <span className="block text-sm font-normal text-muted-foreground mt-1">
+                      {plan.subtitle}
+                    </span>
                   )}
                 </CardTitle>
                 <CardDescription>{plan.description}</CardDescription>
@@ -149,11 +171,15 @@ export function Pricing() {
                 </ul>
 
                 <Button
-                  className={`w-full ${plan.highlight ? "bg-red-600 hover:bg-red-700" : "bg-black hover:bg-zinc-800"}`}
+                  className={`w-full ${
+                    plan.highlight
+                      ? "bg-red-600 hover:bg-red-700"
+                      : "bg-black hover:bg-zinc-800"
+                  }`}
                   asChild
                 >
                   <a
-                    href="https://wa.me/351912345678"
+                    href="https://wa.me/351919097799"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2"
@@ -169,7 +195,9 @@ export function Pricing() {
 
         {/* Surf & Surfskate */}
         <div className="mb-16">
-          <h3 className="text-3xl font-bold text-center mb-8">Surf & Surfskate</h3>
+          <h3 className="text-3xl font-bold text-center mb-8">
+            Surf & Surfskate
+          </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {surfPlans.map((plan) => (
               <Card key={plan.name}>
@@ -193,7 +221,7 @@ export function Pricing() {
 
                   <Button className="w-full bg-black hover:bg-zinc-800" asChild>
                     <a
-                      href="https://wa.me/351912345678"
+                      href="https://wa.me/351919097799"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center gap-2"
@@ -210,7 +238,9 @@ export function Pricing() {
 
         {/* Special Offers */}
         <div className="bg-black text-white rounded-lg p-8 mb-16">
-          <h3 className="text-3xl font-bold text-center mb-8">FAMILY PACK & PARTNERSHIPS - 20% OFF</h3>
+          <h3 className="text-3xl font-bold text-center mb-8">
+            FAMILY PACK & PARTNERSHIPS - 20% OFF
+          </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
@@ -225,11 +255,15 @@ export function Pricing() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
                 <Check className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
-                <span>10% em Beyond Apparel (primeiras coleções & edições limitadas)</span>
+                <span>
+                  10% em Beyond Apparel (primeiras coleções & edições limitadas)
+                </span>
               </li>
               <li className="flex items-start gap-2">
                 <Check className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
-                <span>Acesso prioritário a eventos & experiências especiais</span>
+                <span>
+                  Acesso prioritário a eventos & experiências especiais
+                </span>
               </li>
             </ul>
           </div>
@@ -237,7 +271,9 @@ export function Pricing() {
 
         {/* Single Options */}
         <div>
-          <h3 className="text-3xl font-bold text-center mb-8">SINGLE OPTIONS & SHORT TERM</h3>
+          <h3 className="text-3xl font-bold text-center mb-8">
+            SINGLE OPTIONS & SHORT TERM
+          </h3>
           <div className="flex flex-wrap justify-center gap-6">
             {singleOptions.map((option) => (
               <Card key={option.name} className="w-full md:w-64">
@@ -248,9 +284,12 @@ export function Pricing() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <Button className="w-full bg-red-600 hover:bg-red-700" asChild>
+                  <Button
+                    className="w-full bg-red-600 hover:bg-red-700"
+                    asChild
+                  >
                     <a
-                      href="https://wa.me/351912345678"
+                      href="https://wa.me/351919097799"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center gap-2"
@@ -266,5 +305,5 @@ export function Pricing() {
         </div>
       </div>
     </section>
-  )
+  );
 }
